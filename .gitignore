@@ -1,0 +1,36 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.flutter_tool/
+Generated.xcconfig
+flutter_export_environment.sh
+
+# Android
+android/.gradle/
+android/app/build/
+android/local.properties
+android/.idea/
+android/**/GeneratedPluginRegistrant.java
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Firebase / secrets
+google-services.json
+GoogleService-Info.plist
+.env
+.env.*
